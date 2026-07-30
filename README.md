@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-# ME4: Dolphin vs Whale Classifier
+ ME4: Dolphin vs Whale Classifier
 
 GET 324 - AI, ML and Convergent Technologies
 Laboratory Exercise 10 (Mini-Project) - Mechanical Engineering Group ME4
