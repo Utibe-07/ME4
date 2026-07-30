@@ -1,0 +1,7 @@
+dataset/
+me4_train/
+me4_val/
+me4_test/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
